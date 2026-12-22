@@ -1,0 +1,12 @@
+{
+    "name" : "tushar" ,
+    "age" : "21",
+    "cource" : "BCA",
+    "subject" : ["java" , "c#" , "linux"] , 
+    "address": null,
+    "college" : 
+    {
+        "name": "arya college" ,
+        "city" : "ludhiana"
+    }
+}
